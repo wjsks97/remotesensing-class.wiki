@@ -1,0 +1,1 @@
+[광학원격탐사개론 기말프로젝트 report](https://github.com/wjsks97/remotesensing-class/blob/KNN-algorithm/KNN_final_except%20train%20px.py)
